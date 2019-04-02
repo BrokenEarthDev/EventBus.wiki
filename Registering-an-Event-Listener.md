@@ -9,7 +9,7 @@ You can **unregister** a listener, too. If you unregister a listener, all event 
 all event methods listening to an event won't be called.
 
 ## How to Register and Unregister a Listener
-You'll have to create a listener class containing the event method:
+You'll have to create a listener class containing an event method. `FartEvent` is an empty event class. You can, of course, include more than one event method in a class.
 
 ![Image of Listener class](https://i.imgur.com/JmXD9Ot.png)
 
