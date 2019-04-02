@@ -17,3 +17,10 @@ Next, create an EventBus instance. You can create an instance in a listener clas
 you can register the listener.
 
 ![Creating and instance and registering an event](https://i.imgur.com/UcpIYL3.png)
+
+## Glossary
+
+| **Term** | **Meaning** |
+|----------|-------------|
+| Register | Registering a listener will create an entry in an EventBus object. When an event is called, the EventBus will search the class for event methods listening to the event |
+| Unregister | Unregistering a listener will remove an entry in an EventBus object. The EventBus will no longer search the class for event methods listening to the event when an event is called |
