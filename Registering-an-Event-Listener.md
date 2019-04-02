@@ -18,6 +18,10 @@ you can register the listener.
 
 ![Creating and instance and registering an event](https://i.imgur.com/UcpIYL3.png)
 
+**Pro tip:** You can register and unregister more than one listeners in a line if you have more than one listener.
+
+You can unregister a listener by calling the `unregister` method 
+
 ## Glossary
 
 | **Term** | **Meaning** |
