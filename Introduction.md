@@ -1,5 +1,3 @@
-# Introduction
-
 > In this page, you'll learn more about how the EventBus works. You'll also learn about event methods and listeners.
 > If you have any issues with the wiki, don't hesitate to create a new issue <a href="https://github.com/BrokenEarthDev/EventBus/issues">here</a>
 
