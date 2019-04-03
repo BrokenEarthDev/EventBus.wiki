@@ -1,3 +1,5 @@
+> In this page, you'll learn how to call an event. If you have any issues with the wiki, don't hesitate to create a new issue <a href="https://github.com/BrokenEarthDev/EventBus/issues">here</a>
+
 ## Calling an Event
 **Calling an event** will make an EventBus object search event methods within all registered listeners. All events methods listening to the event will be invoked. Suppose you create an event class called `PlayerDrinkEvent`. There are 3 event
 methods in two listener classes. 
