@@ -5,10 +5,14 @@ If you want an event method to be called, you will have to **register** the list
 Before an event method is called, an EventBus object searches all methods in registered objects to identify more event methods that might be also called.
 You can **unregister** a listener, too. If you unregister a listener, all event methods listening to an event won't be called.
 
+**Summary**
 > You'll have to register a listener containing an event method if you want it to be called. If you unregister a listener,
 all event methods listening to an event won't be called.
 
 ## Registering and Unregistering a Listener
+You can unregister a listener by calling the `unregister` method 
+
+### **Steps:** Registering a listener
 You'll have to create a listener class containing an event method. `FartEvent` is an empty event class. You can, of course, include more than one event method in a class.
 
 ![Image of Listener class](https://i.imgur.com/JmXD9Ot.png)
@@ -19,9 +23,14 @@ you can register the listener.
 ![Creating and instance and registering an event](https://i.imgur.com/UcpIYL3.png)
 
 **Pro tip:** You can register and unregister more than one listeners in a line if you have more than one listener.
+```java
+EVENT_BUS.register(l1, l2, l3);
+EVENT_BUS.unregister(l7, l9);
+```
 
-You can unregister a listener by calling the `unregister` method 
-
+**Summary**
+> You can register a listener by calling `register` in an EventBus object. You can also unregister a listener by
+calling `unregister`.
 ## Glossary
 
 | **Term** | **Meaning** |
