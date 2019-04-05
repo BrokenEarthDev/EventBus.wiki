@@ -25,3 +25,10 @@ Cancelling, uncancelling, and checking if an event is cancelled.
 
 **Summary**
 > A delayed event is an event that can be delayed. It is created by annotating an event with `DelayedEvent`. A cancellable event is an event that can be cancelled from execution. It is created by annotating an event with `CancelledEvent`.
+
+## Glossary
+
+|Term| meaning|
+|-|-|
+|Cancellable event| An event, created by annotating it with `CancellableEvent`, that can be cancelled from execution.|
+|Delayed event| An event created by annotating it with `DelayedEvent`. The execution of its event method(s) are delayed.|
